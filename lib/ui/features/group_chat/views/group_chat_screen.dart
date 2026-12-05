@@ -64,9 +64,9 @@ class _GroupChatScreenState extends State<GroupChatScreen> {
   }
 
   Future<void> _pickFile() async {
-    final result = await FilePicker.platform.pickFiles(allowMultiple: true);
-    if (result == null) return;
-    final attachments = result.files
+    final files = await FilePicker.pickFiles();
+    if (files.isEmpty) return;
+    final attachments = files
         .where((f) => f.path != null)
         .map(
           (f) => ChatAttachment(
@@ -74,7 +74,7 @@ class _GroupChatScreenState extends State<GroupChatScreen> {
             kind: AttachmentKind.file,
             name: f.name,
             path: f.path!,
-            sizeBytes: f.size,
+            sizeBytes: f.lengthSync() ?? 0,
           ),
         )
         .toList();

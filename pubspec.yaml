@@ -27,7 +27,7 @@ dependencies:
   shared_preferences: ^2.3.3
 
   # Penyimpanan aman: kredensial proxy & token sensitif.
-  flutter_secure_storage: ^9.2.2
+  flutter_secure_storage: ^11.0.0
 
   # WebView untuk Android / iOS / macOS — tiap akun satu sesi browser sendiri.
   webview_flutter: ^4.10.0
@@ -39,7 +39,7 @@ dependencies:
   url_launcher: ^6.3.1
 
   # Lampiran group chat: file, foto, video.
-  file_picker: ^8.1.4
+  file_picker: ^13.0.0
   image_picker: ^1.1.2
 
   # ID unik untuk akun, pesan, dan grup.
