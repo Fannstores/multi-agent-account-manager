@@ -1,0 +1,9 @@
+/build/
+/.dart_tool/
+/.packages
+.pub-cache/
+.pub/
+.idea/
+*.iml
+.DS_Store
+flutter_sdk.tar.xz

@@ -1,0 +1,54 @@
+name: multi_agent_account_manager
+description: >-
+  Manajer Akun Multi-Agent — satu aplikasi untuk mengatur banyak akun AI
+  (Muse, Claude Web, Gemini Web, DeepSeek Web, Hark, Cue) dalam satu tempat.
+  Tiap akun login lewat web di WebView-nya sendiri dengan sesi terpisah,
+  bisa ganti akun cepat, dan bisa diskusi bareng di group chat
+  (paralel / review / A2A relay). Tanpa server — semua jalan lokal.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.7.0
+  flutter: '>=3.24.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Pengganti package:flutter/material.dart yang sudah deprecated sejak
+  # Flutter 3.47 — dipakai juga di aplikasi jahit (analyzed bersih).
+  material_ui: ^1.1.0
+
+  # State management — ChangeNotifier + Provider (MVVM).
+  provider: ^6.1.2
+
+  # Penyimpanan lokal: metadata akun & pengaturan.
+  shared_preferences: ^2.3.3
+
+  # Penyimpanan aman: kredensial proxy & token sensitif.
+  flutter_secure_storage: ^9.2.2
+
+  # WebView untuk Android / iOS / macOS — tiap akun satu sesi browser sendiri.
+  webview_flutter: ^4.10.0
+
+  # WebView untuk Windows (WebView2).
+  webview_windows: ^0.4.0
+
+  # Fallback Linux: buka akun di browser sistem.
+  url_launcher: ^6.3.1
+
+  # Lampiran group chat: file, foto, video.
+  file_picker: ^8.1.4
+  image_picker: ^1.1.2
+
+  # ID unik untuk akun, pesan, dan grup.
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
